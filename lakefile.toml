@@ -1,0 +1,6 @@
+name = "lean4-autograder-test"
+version = "0.1.0"
+
+[[require]]
+name = "autograder"
+git = "https://github.com/robertylewis/lean4-autograder-main"

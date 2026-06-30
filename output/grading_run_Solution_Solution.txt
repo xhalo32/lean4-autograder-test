@@ -1,0 +1,102 @@
+Submission compilation output:
+Day.monday
+Day.tuesday
+Bool.true : Bool
+true : Bool
+!true : Bool
+Bool.not : Bool → Bool
+SFLBasicsTest/Solution.lean:377:13: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+myFoo : Bool
+Playground.myFoo : RGB
+RGB.myBlue : RGB
+RGB.myOtherBlue : RGB
+MyNamespace.myDef : Bool
+Nibble.bits Bit.b1 Bit.b0 Bit.b1 Bit.b0 : Nibble
+NatPlayground.Nat.succ (NatPlayground.Nat.succ (NatPlayground.Nat.zero))
+NatPlayground.Nat.succ (n : Nat) : Nat
+NatPlayground.Nat.Nat.pred (n : Nat) : Nat
+NatPlayground.Nat.minustwo (n : Nat) : Nat
+NatPlayground.Nat.add_zero (n : Nat) : n + zero = n
+NatPlayground.Nat.mul_zero (n : Nat) : n * zero = zero
+NatPlayground.Nat.mul_succ (n m : Nat) : n * m.succ = n * m + n
+SFLBasicsTest/Solution.lean:1082:0: warning: declaration uses 'sorry'
+
+
+NatPlayground.Nat.incr_test2:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.binToNat_test3:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.ltb:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.add_id_exercise:
+  passed (1 points)
+  Passed all tests
+
+MyBool.nandb_test1:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.incr:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.andb_eq_orb:
+  passed (3 points)
+  Passed all tests
+
+NatPlayground.identity_fn_applied_twice:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.binToNat_test1:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.binToNat:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.zero_neb_add_one:
+  passed (1 points)
+  Passed all tests
+
+MyBool.nandb:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.incr_test1:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.binToNat_test2:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.ltb_test3:
+  passed (1 points)
+  Passed all tests
+
+MyBool.andb3:
+  passed (1 points)
+  Passed all tests
+
+MyBool.andb3_test1:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.incr_test3:
+  passed (0.5 points)
+  Passed all tests
+
+NatPlayground.Nat.orb_false_true:
+  passed (2 points)
+  Passed all tests
+

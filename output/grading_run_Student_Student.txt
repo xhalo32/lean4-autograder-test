@@ -1,0 +1,140 @@
+Submission compilation output:
+Day.monday
+Day.tuesday
+SFLBasicsTest/Student.lean:262:4: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:266:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:267:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:268:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:269:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:277:4: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:281:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:282:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:283:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:284:8: warning: declaration uses 'sorry'
+Bool.true : Bool
+true : Bool
+!true : Bool
+Bool.not : Bool → Bool
+SFLBasicsTest/Student.lean:375:13: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+myFoo : Bool
+Playground.myFoo : RGB
+RGB.myBlue : RGB
+RGB.myOtherBlue : RGB
+MyNamespace.myDef : Bool
+Nibble.bits Bit.b1 Bit.b0 Bit.b1 Bit.b0 : Nibble
+NatPlayground.Nat.succ (NatPlayground.Nat.succ (NatPlayground.Nat.zero))
+NatPlayground.Nat.succ (n : Nat) : Nat
+NatPlayground.Nat.Nat.pred (n : Nat) : Nat
+NatPlayground.Nat.minustwo (n : Nat) : Nat
+NatPlayground.Nat.add_zero (n : Nat) : n + zero = n
+SFLBasicsTest/Student.lean:719:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:872:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:878:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:914:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:984:4: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:988:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:989:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:991:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1029:8: warning: declaration uses 'sorry'
+NatPlayground.Nat.mul_zero (n : Nat) : n * zero = zero
+NatPlayground.Nat.mul_succ (n m : Nat) : n * m.succ = n * m + n
+SFLBasicsTest/Student.lean:1062:0: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1189:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1196:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1287:4: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1291:4: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1296:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1298:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1300:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1302:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1303:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1304:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1308:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1309:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1310:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1315:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1317:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1319:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1320:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1335:8: warning: declaration uses 'sorry'
+SFLBasicsTest/Student.lean:1353:8: warning: declaration uses 'sorry'
+
+
+NatPlayground.Nat.incr_test2:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.binToNat_test3:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.ltb:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.add_id_exercise:
+  failed (0 points)
+  Proof contains sorry
+
+MyBool.nandb_test1:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.incr:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.andb_eq_orb:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.identity_fn_applied_twice:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.binToNat_test1:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.binToNat:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.zero_neb_add_one:
+  failed (0 points)
+  Proof contains sorry
+
+MyBool.nandb:
+  passed (1 points)
+  Passed all tests
+
+NatPlayground.Nat.incr_test1:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.binToNat_test2:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.ltb_test3:
+  failed (0 points)
+  Proof contains sorry
+
+MyBool.andb3:
+  passed (1 points)
+  Passed all tests
+
+MyBool.andb3_test1:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.incr_test3:
+  failed (0 points)
+  Proof contains sorry
+
+NatPlayground.Nat.orb_false_true:
+  failed (0 points)
+  Proof contains sorry
+
