@@ -1,3 +1,5 @@
+-- This file is adapted from https://github.com/plclub/sf-in-lean which is distributed under the Apache license 2.0: https://github.com/plclub/sf-in-lean/blob/main/LICENSE
+
 import AutograderLib
 
 -- # Basics: Functional Programming in Lean
